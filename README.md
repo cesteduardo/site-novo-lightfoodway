@@ -35,6 +35,7 @@ lightfoodway/
 │   ├── linhas-modal.min.js       Janela de cada linha e visualizador de cardápio
 │   ├── mapa-brasil.min.js        Desenho do mapa
 │   ├── unidades.min.js           Lista de unidades e busca por CEP
+│   ├── municipios.min.json       Coordenadas dos municípios (IBGE), para ordenar a busca por CEP por distância
 │   └── expansao.min.js           Envio do formulário e botões de WhatsApp
 │
 ├── fonts/                        Inter e Bricolage Grotesque, hospedadas aqui mesmo
